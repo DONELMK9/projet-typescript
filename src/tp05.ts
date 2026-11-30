@@ -10,7 +10,6 @@ class Departement {
     }
 }
 
-
 class Ville {
     nom: string;
     population: number;
@@ -27,7 +26,7 @@ class Ville {
 const herault = new Departement("34", "Hérault");
 
 
-const montpellier = new Ville("Montpellier", 34080, herault);
+const montpellier = new Ville("Montpellier", 304101, herault);
 
 
 console.log(montpellier);
